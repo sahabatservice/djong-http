@@ -1,6 +1,6 @@
 {
   "name": "@djong/http",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Zero-dependency modern HTTP client on native fetch with retries, circuit breaker, timeouts, interceptors, and SSRF protection.",
   "type": "module",
   "main": "./src/index.js",
