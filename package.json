@@ -1,0 +1,52 @@
+{
+  "name": "@djong/http",
+  "version": "0.1.0",
+  "description": "Zero-dependency modern HTTP client on native fetch with retries, circuit breaker, timeouts, interceptors, and SSRF protection.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "files": [
+    "src",
+    "types",
+    "README.md",
+    "README.id.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": [
+    "http",
+    "fetch",
+    "http-client",
+    "ssrf",
+    "retry",
+    "circuit-breaker",
+    "zero-dependency",
+    "typescript",
+    "djong"
+  ],
+  "author": "sahabatservice <sahabatservice@gmail.com>",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sahabatservice/djong-http.git"
+  },
+  "homepage": "https://github.com/sahabatservice/djong-http#readme",
+  "bugs": {
+    "url": "https://github.com/sahabatservice/djong-http/issues"
+  },
+  "dependencies": {}
+}
